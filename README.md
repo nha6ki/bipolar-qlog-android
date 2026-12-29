@@ -9,23 +9,23 @@ Track your mood, bedtime and wake time in English or Japanese. Choose your daily
 **Requirements** · Android 9 or later and an up-to-date Android System WebView.
 
 1. Open [Releases](https://github.com/nha6ki/bipolar-qlog-android/releases), choose a published version and expand **Assets**.
-2. Download the file ending in `.apk`. For v0.8.4, choose `BipolarQLog-0.8.4.apk`. The source archives contain distribution documents. Only the APK installs the app.
+2. Download the file ending in `.apk`. For v0.8.5, choose `BipolarQLog-0.8.5.apk`. The source archives contain distribution documents. Only the APK installs the app.
 3. Compare the APK’s SHA-256 with the entry in `SHA256SUMS` from the same release. If they differ, do not install it.
 4. Open the APK on your Android device and follow the installation prompts.
 
 **Before updating**, save an encrypted `.qlog` backup and keep its passphrase separately. Install the new APK over the existing app. If the update fails, keep the installed app and its records in place. Restoring a backup replaces current records.
 
-### Version 0.8.4
+### Version 0.8.5
 
-- Add **Mood** from Questions to rate your day from −3 to +3, with 0 for your usual mood. The separate low and elevated mood prompts and your earlier entries remain available.
-- In appointment reports, daily entries and assessment scales each have their own **Select all** and **Clear all** buttons. Only daily entries start selected when you open a new report or change dates. Discussion notes remain optional.
-- Reviewed all 264 prompts and revised 80 in Japanese, English or both. Daily mood and symptom questions now ask about the whole day. Earlier answers still reflect the moment they were recorded. Assessment scales are unchanged.
+- Remove a paused prompt from My questions without losing earlier answers. Find it in Browse to add it again.
+- New reports and date changes select only active prompts with entries in the period. You can still select inactive prompts individually or with Select all.
+- One confirmation at export covers gambling, sexual interest and the amount spent on unplanned purchases. Detailed reports include written answers in the same check. Bowel movements need no confirmation.
 
 | Item | Value |
 | --- | --- |
 | Application ID | `io.github.nha6ki.bipolarqlog` |
-| Version code | `12` |
-| APK SHA-256 | `eba24c026bbf208edb0932952c6c00bdc3b950c6e4590da4ec2a553983ba4282` |
+| Version code | `13` |
+| APK SHA-256 | `0ecd9a053d3e82fa81f1adb95177726a6025e6bb602891d9e728865a23aad909` |
 | Signing certificate SHA-256 | `e987ec83d658e6da58c5f60e48905d11d7d20a6889166b1f09f18323dcf9657d` |
 
 Automated checks covered the APK signature and embedded screens. Installation, reminders, PDF export and backup restoration have not been tested on a physical device. Device settings may delay or suppress reminders.
